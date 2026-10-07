@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
-import 'colorful_text.dart';
 
 class GradientContainer extends StatelessWidget {
-  const GradientContainer({super.key});
+  const GradientContainer({super.key, required this.child});
+
+  final Widget child;
 
   @override
   Widget build(BuildContext context) {
@@ -10,15 +11,15 @@ class GradientContainer extends StatelessWidget {
       decoration: const BoxDecoration(
         gradient: LinearGradient(
           colors: [
-            Color.fromARGB(255, 78, 13, 151),
-            Color.fromARGB(255, 107, 15, 168),
+            Color.fromARGB(255, 154, 107, 207),
+            Color.fromARGB(255, 81, 46, 105),
           ],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
       ),
-      child: const Center(
-        child: StartScreen(),
+      child: Center(
+        child: child,
       ),
     );
   }
