@@ -1,0 +1,5 @@
+Run these in your project folder:
+
+flutter pub add firebase_core cloud_firestore qr_flutter mobile_scanner
+dart pub global activate flutterfire_cli
+flutterfire configure        # creates lib/firebase_options.dart
